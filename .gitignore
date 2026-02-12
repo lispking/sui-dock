@@ -1,0 +1,14 @@
+node_modules
+.pnpm-store
+.DS_Store
+*.log
+*.tsbuildinfo
+coverage
+dist
+build
+.env
+.env.*
+apps/web/.vite
+apps/web/test-results
+apps/web/playwright-report
+contracts/sui_dock/build

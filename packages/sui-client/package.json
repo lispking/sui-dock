@@ -1,0 +1,21 @@
+{
+  "name": "@sui-dock/sui-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo 'lint sui-client: skip'",
+    "test": "echo 'test sui-client: skip'"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.21.0",
+    "@sui-dock/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
